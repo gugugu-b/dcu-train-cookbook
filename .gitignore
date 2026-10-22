@@ -18,4 +18,6 @@ __pycache__/
 
 # Logs / runtime
 *.log
+# Keep benchmark evidence referenced by the training documentation.
+!docs/model-pretrain/**/logs/*.log
 *.tmp

@@ -33,6 +33,7 @@ Qwen3-VL 是阿里通义千问第三代视觉多模态理解模型，支持 2B ~
       <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
       <td>-</td>
       <td>-</td>
+      <td align="center">-</td>
     </tr>
     <tr>
       <td>qwen3-VL-4B</td>
@@ -41,23 +42,25 @@ Qwen3-VL 是阿里通义千问第三代视觉多模态理解模型，支持 2B ~
       <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
       <td>-</td>
       <td>-</td>
+      <td align="center">-</td>
     </tr>
     <tr>
       <td>qwen3-VL-8B</td>
       <td>8</td><td>bf16</td>
       <td>1</td><td>32</td><td>4096</td>
       <td>1</td><td>1</td><td>-</td><td>-</td><td>1</td>
-      <td>2874</td>
+      <td>2798</td>
       <td><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/qwen3">✅</a></td>
-      <td>-</td>
+      <td align="center"><a href="./logs/Qwen3vl-8B-dcu8-b32-s4096.log">bw1100(2798)</a>:<a href="./logs/Qwen3vl-8B-h20_8-b32-s4096.log">h20(2253)</a>=124%</td>
     </tr>
     <tr>
       <td>qwen3-VL-32B</td>
       <td>8</td><td>bf16</td>
       <td>1</td><td>32</td><td>4096</td>
       <td>2</td><td>1</td><td>-</td><td>-</td><td>2</td>
-      <td>700</td>
+      <td>712</td>
       <td><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/qwen3">✅</a></td>
+      <td align="center"><a href="./logs/Qwen3vl-32B-dcu8-b32-s4096.log">bw1100(712)</a>:<a href="./logs/Qwen3vl-32B-h20_8-b32-s4096.log">h20(524)</a>=135%</td>
     </tr>
     <tr>
       <td>qwen3-VL-30B-A3B</td>
@@ -66,7 +69,16 @@ Qwen3-VL 是阿里通义千问第三代视觉多模态理解模型，支持 2B ~
       <td>1</td><td>1</td><td>1</td><td>1</td><td>1</td>
       <td>850</td>
       <td><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/qwen3">✅</a></td>
-      <td>-</td>
+      <td align="center">历史记录（未附日志）</td>
+    </tr>
+    <tr>
+      <td>qwen3-VL-30B-A3B</td>
+      <td>8</td><td>bf16</td>
+      <td>1</td><td>32</td><td>4096</td>
+      <td>1</td><td>1</td><td>1</td><td>8</td><td>1</td>
+      <td>2433</td>
+      <td><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/qwen3">✅</a></td>
+      <td align="center"><a href="./logs/Qwen3vl-30B-A3B-dcu8-b32-s4096.log">bw1100(2433)</a>:<a href="./logs/Qwen3vl-30B-A3B-h20_8-b32-s4096.log">h20(3104)</a>=78%</td>
     </tr>
     <tr>
       <td>qwen3-VL-235B-A22B</td>
@@ -75,6 +87,7 @@ Qwen3-VL 是阿里通义千问第三代视觉多模态理解模型，支持 2B ~
       <td>-</td><td>-</td><td>-</td><td>-</td><td>-</td>
       <td>-</td>
       <td>-</td>
+      <td align="center">-</td>
     </tr>
   </tbody>
 </table>
@@ -83,4 +96,4 @@ Qwen3-VL 是阿里通义千问第三代视觉多模态理解模型，支持 2B ~
 
 - Qwen3-VL 原生支持 bf16，在 DCU 上运行稳定
 - MoE 模型的激活参数很小，实际显存需求低于同等 dense 模型
-- VLM模型存在前置的vision model, 对pp1的显存需求更高 
+- VLM模型存在前置的vision model, 对pp1的显存需求更高

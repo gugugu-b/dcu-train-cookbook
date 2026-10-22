@@ -16,6 +16,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
       <th colspan="5" style="text-align:center" >测试并行策略</th>
       <th rowspan="2">吞吐量(token/s/gpu)</th>
       <th rowspan="2">测试脚本</th>
+      <th rowspan="2">备注</th>
     </tr>
     <tr>
       <th >micro batch size</th>
@@ -32,6 +33,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
       <td>1</td><td>1</td><td>-</td><td>-</td><td>2</td>
       <td>4783</td>
       <td align="center"><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/llama2">✅</a></td>
+      <td align="center">-</td>
     </tr>
     <tr>
       <td>llama2-13B</td>
@@ -40,6 +42,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
       <td>2</td><td>1</td><td>-</td><td>-</td><td>2</td>
       <td>2402</td>
       <td align="center"><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/llama2">✅</a></td>
+      <td align="center">-</td>
     </tr>
     <tr>
       <td>llama2-70B</td>
@@ -48,6 +51,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
       <td>4</td><td>1</td><td>-</td><td>-</td><td>8</td>
       <td>510</td>
       <td align="center"><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/llama2">✅</a></td>
+      <td align="center">-</td>
     </tr>
     <tr>
       <td>llama3-8B</td>
@@ -56,6 +60,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
       <td>2</td><td>1</td><td>-</td><td>-</td><td>1</td>
       <td>4102</td>
       <td align="center"><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/llama3">✅</a></td>
+      <td align="center">-</td>
     </tr>
     <tr>
       <td>llama3-70B</td>
@@ -64,6 +69,7 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
       <td>4</td><td>1</td><td>-</td><td>-</td><td>8</td>
       <td>423</td>
       <td align="center"><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/llama3">✅</a></td>
+      <td align="center">-</td>
     </tr>
     <tr>
       <td>llama3-405B</td>
@@ -72,9 +78,12 @@ Llama2 和 Llama3 是 Meta 开源的大语言模型，均为dense模型，支持
       <td>8</td><td>2</td><td>-</td><td>-</td><td>16</td>
       <td>69</td>
       <td align="center"><a href="http://42.228.13.241:10068/dcutoolkit/deeplearing/dcu_megatron/-/tree/core_v0.17.0/examples/llama3">✅</a></td>
+      <td align="center">-</td>
     </tr>
   </tbody>
 </table>
+
+补充日志：[Llama2-70B，64 卡，GBS1024，seq4096](./logs/Llama2-70B-dcu64-b1024-s4096.log)。该日志的 global batch size 为 1024，与表中 GBS256 的记录不同。
 
 ## DCU 适配注意
 

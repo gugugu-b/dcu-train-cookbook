@@ -12,7 +12,7 @@
 - **故障排查** — 常见问题、错误码、FAQ
 - **性能基准** — 各模型在 DCU 上的实测数据
 
-## 📋 模型列表
+## 📋 模型列表(绿色对勾可点击)
 
 <table>
   <thead>
@@ -109,7 +109,7 @@
       <td>Llama 2/3</td>
       <td align="center">-</td>
       <td align="center"><a href="docs/model-pretrain/BW1000/LLM/Llama.md">✅</a></td>
-      <td align="center">-</td>
+      <td align="center"><a href="docs/model-pretrain/BW1100/LLM/Llama.md">✅</a></td>
       <td align="center">-</td>
       <td align="center">-</td>
       <td align="center">-</td>
